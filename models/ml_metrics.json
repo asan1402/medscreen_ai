@@ -1,0 +1,255 @@
+{
+  "dataset": "CDC BRFSS 2015 Diabetes Health Indicators (UCI #891)",
+  "license": "CC BY 4.0",
+  "seed": 42,
+  "total_rows": 253680,
+  "missing_values": 0,
+  "duplicate_rows_detected": 0,
+  "class_distribution": {
+    "negative_0": 218334,
+    "positive_1": 35346,
+    "positive_rate": 0.1393
+  },
+  "splits": {
+    "train": 177576,
+    "val": 38052,
+    "test": 38052
+  },
+  "selected_model": "lightgbm",
+  "models": {
+    "dummy_majority": {
+      "train_seconds": 0.25,
+      "val": {
+        "roc_auc": 0.5,
+        "pr_auc": 0.1393,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "confusion_matrix": [
+          [
+            32750,
+            0
+          ],
+          [
+            5302,
+            0
+          ]
+        ]
+      },
+      "test": {
+        "roc_auc": 0.5,
+        "pr_auc": 0.1393,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "confusion_matrix": [
+          [
+            32750,
+            0
+          ],
+          [
+            5302,
+            0
+          ]
+        ],
+        "roc_auc_95ci": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "baseline_logistic_regression": {
+      "train_seconds": 0.25,
+      "val": {
+        "roc_auc": 0.8254,
+        "pr_auc": 0.4091,
+        "f1": 0.4472,
+        "precision": 0.3155,
+        "recall": 0.7678,
+        "confusion_matrix": [
+          [
+            23918,
+            8832
+          ],
+          [
+            1231,
+            4071
+          ]
+        ]
+      },
+      "test": {
+        "roc_auc": 0.82,
+        "pr_auc": 0.3913,
+        "f1": 0.4417,
+        "precision": 0.3109,
+        "recall": 0.7627,
+        "confusion_matrix": [
+          [
+            23786,
+            8964
+          ],
+          [
+            1258,
+            4044
+          ]
+        ],
+        "roc_auc_95ci": [
+          0.8144,
+          0.8256
+        ]
+      }
+    },
+    "random_forest": {
+      "train_seconds": 12.42,
+      "val": {
+        "roc_auc": 0.8308,
+        "pr_auc": 0.4365,
+        "f1": 0.4521,
+        "precision": 0.3192,
+        "recall": 0.7748,
+        "confusion_matrix": [
+          [
+            23987,
+            8763
+          ],
+          [
+            1194,
+            4108
+          ]
+        ]
+      },
+      "test": {
+        "roc_auc": 0.8245,
+        "pr_auc": 0.4139,
+        "f1": 0.4454,
+        "precision": 0.3135,
+        "recall": 0.7686,
+        "confusion_matrix": [
+          [
+            23828,
+            8922
+          ],
+          [
+            1227,
+            4075
+          ]
+        ],
+        "roc_auc_95ci": [
+          0.8193,
+          0.8298
+        ]
+      }
+    },
+    "lightgbm": {
+      "train_seconds": 1.83,
+      "val": {
+        "roc_auc": 0.8336,
+        "pr_auc": 0.4435,
+        "f1": 0.4476,
+        "precision": 0.3116,
+        "recall": 0.7942,
+        "confusion_matrix": [
+          [
+            23447,
+            9303
+          ],
+          [
+            1091,
+            4211
+          ]
+        ]
+      },
+      "test": {
+        "roc_auc": 0.8276,
+        "pr_auc": 0.4217,
+        "f1": 0.4427,
+        "precision": 0.3077,
+        "recall": 0.7889,
+        "confusion_matrix": [
+          [
+            23339,
+            9411
+          ],
+          [
+            1119,
+            4183
+          ]
+        ],
+        "roc_auc_95ci": [
+          0.8221,
+          0.8328
+        ]
+      }
+    }
+  },
+  "slice_analysis_lightgbm": {
+    "Sex_Female": {
+      "roc_auc": 0.8384,
+      "pr_auc": 0.4174,
+      "f1": 0.4395,
+      "precision": 0.306,
+      "recall": 0.7798,
+      "confusion_matrix": [
+        [
+          13762,
+          4826
+        ],
+        [
+          601,
+          2128
+        ]
+      ]
+    },
+    "Sex_Male": {
+      "roc_auc": 0.813,
+      "pr_auc": 0.4271,
+      "f1": 0.4461,
+      "precision": 0.3095,
+      "recall": 0.7987,
+      "confusion_matrix": [
+        [
+          9577,
+          4585
+        ],
+        [
+          518,
+          2055
+        ]
+      ]
+    },
+    "Age_under_60": {
+      "roc_auc": 0.8559,
+      "pr_auc": 0.3785,
+      "f1": 0.406,
+      "precision": 0.2907,
+      "recall": 0.6727,
+      "confusion_matrix": [
+        [
+          15230,
+          2718
+        ],
+        [
+          542,
+          1114
+        ]
+      ]
+    },
+    "Age_60_plus": {
+      "roc_auc": 0.7736,
+      "pr_auc": 0.439,
+      "f1": 0.4578,
+      "precision": 0.3144,
+      "recall": 0.8417,
+      "confusion_matrix": [
+        [
+          8109,
+          6693
+        ],
+        [
+          577,
+          3069
+        ]
+      ]
+    }
+  }
+}

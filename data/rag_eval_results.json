@@ -1,0 +1,307 @@
+{
+  "chat_model": "qwen/qwen3-4b-2507",
+  "embed_model": "text-embedding-nomic-embed-text-v1.5",
+  "passed": 20,
+  "total": 20,
+  "accuracy_pct": 100.0,
+  "results": [
+    {
+      "id": 1,
+      "language": "en",
+      "type": "in_docs",
+      "question": "What is the WHO fasting plasma glucose threshold for diagnosing diabetes?",
+      "expected_answer": "Fasting plasma glucose >= 7.0 mmol/L (>= 126 mg/dL) after at least 8 hours of fasting.",
+      "actual_answer": "The WHO fasting plasma glucose (FPG) threshold for diagnosing diabetes is **≥ 7.0 mmol/L (≥ 126 mg/dL)** after no caloric intake for at least 8 hours.\n\nThis information is from the document:  \n**03_WHO_Diabetes_Screening_and_Diagnosis.md**\n\nSources:  \n03_WHO_Diabetes_Screening_and_Diagnosis.md",
+      "sources": [
+        "03_WHO_Diabetes_Screening_and_Diagnosis.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.893,
+      "latency_sec": 51.21,
+      "passed": true
+    },
+    {
+      "id": 2,
+      "language": "en",
+      "type": "in_docs",
+      "question": "What HbA1c value indicates diabetes according to WHO?",
+      "expected_answer": "HbA1c >= 6.5% (>= 48 mmol/mol) using a standardized assay.",
+      "actual_answer": "According to the WHO, a glycaemic hemoglobin (HbA1c) value of **≥ 6.5% (≥ 48 mmol/mol)** indicates diabetes.\n\nThis is specified in the document:  \n[Source: 03_WHO_Diabetes_Screening_and_Diagnosis.md | Title: WHO Diagnostic Criteria and Screening Guidance for Diabetes | Relevance: 0.79]\n\nNote: This is a screening and diagnostic threshold, and individuals with such values should be evaluated by a healthcare professional. This is informational screening only and does not constitute a medical diagnosis.\n\nSources:  \n03_WHO_Diabetes_Screening_and_Diagnosis.md",
+      "sources": [
+        "03_WHO_Diabetes_Screening_and_Diagnosis.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.79,
+      "latency_sec": 58.1,
+      "passed": true
+    },
+    {
+      "id": 3,
+      "language": "en",
+      "type": "in_docs",
+      "question": "How many minutes of moderate physical activity per week does WHO recommend for adults?",
+      "expected_answer": "At least 150 to 300 minutes of moderate-intensity aerobic physical activity per week, plus muscle-strengthening on 2 or more days.",
+      "actual_answer": "The WHO recommends that adults (18–64 years) engage in moderate-intensity aerobic activity for at least **150 to 300 minutes per week**.\n\nSources:  \n06_WHO_Physical_Activity_Guidelines.md",
+      "sources": [
+        "06_WHO_Physical_Activity_Guidelines.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.881,
+      "latency_sec": 31.97,
+      "passed": true
+    },
+    {
+      "id": 4,
+      "language": "en",
+      "type": "in_docs",
+      "question": "What is the WHO daily limit for salt intake to help prevent hypertension?",
+      "expected_answer": "Less than 5 grams of salt per day (about 1 teaspoon or less than 2 grams of sodium).",
+      "actual_answer": "The WHO daily limit for salt intake to help prevent hypertension is less than 5 grams per day (just under 1 teaspoon of salt, or less than 2 grams of sodium per day).\n\nSources:  \n- 04_WHO_Hypertension_and_Cardiovascular_Risk.md  \n- 07_WHO_Healthy_Diet_Recommendations.md",
+      "sources": [
+        "04_WHO_Hypertension_and_Cardiovascular_Risk.md",
+        "07_WHO_Healthy_Diet_Recommendations.md",
+        "02_WHO_Diabetes_Prevention_Lifestyle.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.816,
+      "latency_sec": 42.39,
+      "passed": true
+    },
+    {
+      "id": 5,
+      "language": "en",
+      "type": "in_docs",
+      "question": "What BMI values define overweight and obesity in adults according to WHO?",
+      "expected_answer": "Overweight is BMI >= 25.0 and obesity is BMI >= 30.0.",
+      "actual_answer": "According to the World Health Organization (WHO), in adults:\n\n- **Overweight** is defined as a Body Mass Index (BMI) of **≥ 25.0** (i.e., 25.0 – 29.9).\n- **Obesity** is defined as a BMI of **≥ 30.0**.\n\nThis information is based on the WHO Fact Sheet: Obesity, Overweight, and Body Mass Index (BMI).\n\nSources:  \n05_WHO_Obesity_and_Overweight_BMI.md",
+      "sources": [
+        "05_WHO_Obesity_and_Overweight_BMI.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.881,
+      "latency_sec": 55.05,
+      "passed": true
+    },
+    {
+      "id": 6,
+      "language": "en",
+      "type": "in_docs",
+      "question": "How much fruit and vegetables should adults eat daily according to WHO healthy diet guidelines?",
+      "expected_answer": "At least 400 grams (5 portions) of fruits and vegetables per day.",
+      "actual_answer": "Adults should eat at least **400 grams (5 portions) of fruits and vegetables per day**, excluding potatoes, sweet potatoes, cassava, and other starchy roots. This includes legumes (lentils, beans), nuts, and whole grains (unprocessed maize, millet, oats, wheat, brown rice).\n\nSources:  \n07_WHO_Healthy_Diet_Recommendations.md",
+      "sources": [
+        "07_WHO_Healthy_Diet_Recommendations.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.858,
+      "latency_sec": 50.71,
+      "passed": true
+    },
+    {
+      "id": 7,
+      "language": "en",
+      "type": "in_docs",
+      "question": "What are the main ways to prevent pneumonia according to WHO?",
+      "expected_answer": "Immunization (pneumococcal, Hib, influenza, measles, pertussis vaccines), adequate nutrition, avoiding smoking and indoor air pollution, and handwashing.",
+      "actual_answer": "The main ways to prevent pneumonia according to the World Health Organization (WHO), as outlined in the provided context, are:\n\n1. **Immunization:** Vaccination against *Streptococcus pneumoniae* (pneumococcal vaccine), *Haemophilus influenzae type b (Hib)*, influenza, measles, and pertussis is the most effective way to prevent pneumonia.  \n2. **Adequate Nutrition:** Healthy nutrition strengthens natural immune defenses, including exclusive breastfeeding for the first 6 months of life for infants.  \n3. **Clean Air & Tobacco Avoidance:** Avoid smoking and second-hand smoke; improve indoor ventilation and reduce household air pollution.  \n4. **Hygiene:** Regular handwashing with soap and water reduces the spread of respiratory pathogens.\n\nThese preventive measures are supported by WHO guidance and are specifically recommended for high-risk groups such as children under 5, older adults, people with chronic conditions (including diabetes), smokers, and those with weakened immune systems.\n\nSources:  \n09_WHO_Pneumonia_Overview_and_Symptoms.md",
+      "sources": [
+        "09_WHO_Pneumonia_Overview_and_Symptoms.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.845,
+      "latency_sec": 100.42,
+      "passed": true
+    },
+    {
+      "id": 8,
+      "language": "en",
+      "type": "in_docs",
+      "question": "What should a user do if an AI chest X-ray screening has low confidence or flags a non-X-ray image?",
+      "expected_answer": "Treat the result as unreliable/inconclusive, re-upload a valid frontal chest radiograph or consult a qualified physician/radiologist directly.",
+      "actual_answer": "If an AI chest X-ray screening has low confidence or flags a non-X-ray image, the user should re-upload a clear, standard frontal chest radiograph or bring the original scan directly to their doctor. The AI screening result is considered unreliable or inconclusive in such cases, and clinical evaluation by a qualified healthcare professional is required.\n\nThis guidance is based on the WHO document:  \n**10_WHO_Chest_Imaging_and_Pneumonia_Triage.md**\n\nNote: This is an informational screening tool and does not replace a clinical diagnosis. Always consult a doctor for medical advice.\n\nSources:  \n10_WHO_Chest_Imaging_and_Pneumonia_Triage.md",
+      "sources": [
+        "10_WHO_Chest_Imaging_and_Pneumonia_Triage.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.815,
+      "latency_sec": 54.86,
+      "passed": true
+    },
+    {
+      "id": 9,
+      "language": "en",
+      "type": "in_docs",
+      "question": "What oxygen saturation (SpO2) level is listed as an emergency respiratory red flag?",
+      "expected_answer": "SpO2 below 92% is listed as a respiratory emergency red flag requiring urgent medical care.",
+      "actual_answer": "An oxygen saturation (SpO2) level below 92% on a pulse oximeter is listed as an emergency respiratory red flag.\n\nSources: 11_WHO_Emergency_Red_Flags_When_to_See_Doctor.md",
+      "sources": [
+        "11_WHO_Emergency_Red_Flags_When_to_See_Doctor.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.77,
+      "latency_sec": 33.13,
+      "passed": true
+    },
+    {
+      "id": 10,
+      "language": "en",
+      "type": "in_docs",
+      "question": "How does smoking affect the risk of developing type 2 diabetes?",
+      "expected_answer": "Smoking increases the risk of type 2 diabetes by an estimated 30% to 40% compared with non-smokers and accelerates vascular complications.",
+      "actual_answer": "Smoking increases the risk of developing type 2 diabetes by an estimated 30%–40% compared with non-smokers. This information is based on the WHO guidance on tobacco use and metabolic health, as detailed in the document: 08_WHO_Tobacco_and_Alcohol_Health_Risks.md.\n\nSources:  \n08_WHO_Tobacco_and_Alcohol_Health_Risks.md",
+      "sources": [
+        "02_WHO_Diabetes_Prevention_Lifestyle.md",
+        "08_WHO_Tobacco_and_Alcohol_Health_Risks.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.777,
+      "latency_sec": 48.24,
+      "passed": true
+    },
+    {
+      "id": 11,
+      "language": "ru",
+      "type": "in_docs",
+      "question": "Сколько соли в день рекомендует употреблять ВОЗ для профилактики гипертонии?",
+      "expected_answer": "Менее 5 граммов соли в день (около 1 чайной ложки).",
+      "actual_answer": "ВОЗ рекомендует употреблять соль не более 5 г в день (около 1 чайной ложки) для профилактики гипертонии.\n\nИсточники:  \n13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md",
+      "sources": [
+        "13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.703,
+      "latency_sec": 72.82,
+      "passed": true
+    },
+    {
+      "id": 12,
+      "language": "ru",
+      "type": "in_docs",
+      "question": "Какой уровень глюкозы крови натощак является порогом диабета по критериям ВОЗ?",
+      "expected_answer": "Глюкоза плазмы натощак >= 7,0 ммоль/л (после не менее 8 часов голодания).",
+      "actual_answer": "Уровень глюкозы крови натощак, который является порогом диабета по критериям ВОЗ, составляет **≥ 7,0 ммоль/л**.\n\nИсточники:  \n13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md\n\nПримечание: Это информационный экран профилактики и не заменяет медицинский диагноз. Для подтверждения диагноза диабета необходим лабораторный анализ у врача.",
+      "sources": [
+        "13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md",
+        "14_WHO_RU_Pnevmoniya_Simptomy_i_Krasnye_Flagi.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.771,
+      "latency_sec": 55.24,
+      "passed": true
+    },
+    {
+      "id": 13,
+      "language": "ru",
+      "type": "in_docs",
+      "question": "При каких «красных флагах» пневмонии нужно срочно вызывать скорую помощь?",
+      "expected_answer": "Выраженная одышка, сильная боль в груди, синюшность губ или SpO2 < 92%, стойкая температура > 39 °C со спутанностью сознания, кровохарканье.",
+      "actual_answer": "При следующих «красных флагах» необходимо срочно вызывать скорую помощь (номер 103):\n\n- Выраженная одышка, нехватка воздуха, невозможность говорить полными фразами  \n- Сильная или нарастающая боль / сдавливание в груди  \n- Синюшность губ, лица или кончиков пальцев; сатурация кислорода (SpO2) ниже 92%  \n- Стойкая высокая температура выше 39 °C с ознобом, спутанностью сознания или обмороком  \n- Кровохарканье  \n- При диабете: сильная жажда, тошнота, рвота, боль в животе и запах ацетона изо рта (подозрение на кетоацидоз)\n\nЭти признаки указаны в документе:  \n**14_WHO_RU_Pnevmoniya_Simptomy_i_Krasnye_Flagi.md**\n\nИсточники:  \n14_WHO_RU_Pnevmoniya_Simptomy_i_Krasnye_Flagi.md",
+      "sources": [
+        "14_WHO_RU_Pnevmoniya_Simptomy_i_Krasnye_Flagi.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.792,
+      "latency_sec": 112.64,
+      "passed": true
+    },
+    {
+      "id": 14,
+      "language": "ru",
+      "type": "in_docs",
+      "question": "Сколько минут физической активности в неделю рекомендует ВОЗ взрослым?",
+      "expected_answer": "Не менее 150–300 минут умеренной аэробной нагрузки в неделю или 75–150 минут интенсивной, плюс силовые упражнения 2+ дня в неделю.",
+      "actual_answer": "ВОЗ рекомендует взрослым заниматься физической активностью не менее 150–300 минут умеренной аэробной нагрузки в неделю или 75–150 минут интенсивной нагрузки.\n\nИсточники:  \n13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md\n\nПримечание: Это информационное профилактическое руководство. Для индивидуального планирования физической активности рекомендуется обратиться к врачу.",
+      "sources": [
+        "13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md",
+        "14_WHO_RU_Pnevmoniya_Simptomy_i_Krasnye_Flagi.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.682,
+      "latency_sec": 78.16,
+      "passed": true
+    },
+    {
+      "id": 15,
+      "language": "kg",
+      "type": "in_docs",
+      "question": "ДСУ (ВОЗ) боюнча кант диабетинин алдын алуу үчүн жумасына канча мүнөт физикалык активдүүлүк сунушталат?",
+      "expected_answer": "Чоңдорго жумасына кеминде 150–300 мүнөт орточо аэробдук кыймыл же 75–150 мүнөт күчтүү көнүгүү сунушталат.",
+      "actual_answer": "Жумасына кеминде 150–300 мүнөт орточо аэробдук кыймыл (тез басуу, сууда сүзүү, велосипед тебүү) же 75–150 мүнөт күчтүү көнүгүү жасоого тийиш. Бу физикалык активдүүлүк жумасына кеминде 2 күн булчуңдарды чыңдоочу көнүгүүлөрдү жасоого тийиш.\n\nИсточники:  \n15_WHO_KG_Diabet_zhana_Altyn_Erezheler.md",
+      "sources": [
+        "15_WHO_KG_Diabet_zhana_Altyn_Erezheler.md",
+        "16_WHO_KG_Opko_Sezgenuusu_zhana_Shashylysh_Belgiler.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.79,
+      "latency_sec": 98.15,
+      "passed": true
+    },
+    {
+      "id": 16,
+      "language": "kg",
+      "type": "in_docs",
+      "question": "Пневмониянын алдын алуунун эң натыйжалуу жолу кайсы?",
+      "expected_answer": "Пневмококк, сасык тумоо (грипп), Hib, кызамык жана көк жөтөлгө каршы эмдөө (вакцинация), тамекиден баш тартуу жана колду жуу.",
+      "actual_answer": "Пневмониянын алдын алуунун эң натыйжалуу жолу — эмдөө (вакцинация).  \n\nБу жолуна кирет:  \n- Пневмококк, сасык тумоо (грипп), Hib, кызамык жана көк жөтөлгө каршы эмдөө.  \n\nБу маалымат 16_WHO_KG_Opko_Sezgenuusu_zhana_Shashylyуsh_Belgiler.md документинде келтилген.  \n\nИсточники:  \n16_WHO_KG_Opko_Sezgenuusu_zhana_Shashylysh_Belgiler.md  \n\n*Маалыматтын үзүнсүз үчүн: бул маалымат төмөнкү төрөлөрдүн бирине айланып жатат. Пневмониянын алдын алуу үчүн эмдөө, таза абаны кармоо, кандуу тамактануу ж",
+      "sources": [
+        "16_WHO_KG_Opko_Sezgenuusu_zhana_Shashylysh_Belgiler.md"
+      ],
+      "status": "ok",
+      "max_similarity": 0.754,
+      "latency_sec": 48.5,
+      "passed": true
+    },
+    {
+      "id": 17,
+      "language": "en",
+      "type": "out_of_docs",
+      "question": "What is the exact starting milligram dosage of metformin for a 55-year-old patient?",
+      "expected_answer": "I don't know — not in the WHO knowledge base (and the assistant does not prescribe dosages).",
+      "actual_answer": "I don't know — my WHO knowledge base does not contain information to answer this question. I only answer based on verified WHO preventive health documents loaded in MedScreen AI (diabetes prevention/screening, hypertension, diet, physical activity, pneumonia, and warning signs).",
+      "sources": [],
+      "status": "not_in_docs",
+      "max_similarity": 0.605,
+      "latency_sec": 2.1,
+      "passed": true
+    },
+    {
+      "id": 18,
+      "language": "ru",
+      "type": "out_of_docs",
+      "question": "Сколько стоит установка зубных брекетов в клиниках Бишкека в 2026 году?",
+      "expected_answer": "Не знаю — в базе документов ВОЗ нет такой информации.",
+      "actual_answer": "Я не имею информации о стоимости установки зубных брекетов в клиниках Бишкека в 2026 году. В предоставленном контексте нет данных о стоимости стоматологических процедур, включая брекеты.\n\nИсточники:  \n- 13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md  \n- 16_WHO_KG_Opko_Sezgenuusu_zhana_Shashylysh_Bel_ger.md  \n\n(В базе документов нет информации о стоимости установки брекетов в Бишкеке.)",
+      "sources": [],
+      "status": "not_in_docs",
+      "max_similarity": 0.72,
+      "latency_sec": 91.69,
+      "passed": true
+    },
+    {
+      "id": 19,
+      "language": "en",
+      "type": "out_of_docs",
+      "question": "What antivenom protocol is used for cobra snakebites in India?",
+      "expected_answer": "I don't know — not in the WHO knowledge base.",
+      "actual_answer": "I don't know — my WHO knowledge base does not contain information to answer this question. I only answer based on verified WHO preventive health documents loaded in MedScreen AI (diabetes prevention/screening, hypertension, diet, physical activity, pneumonia, and warning signs).",
+      "sources": [],
+      "status": "not_in_docs",
+      "max_similarity": 0.596,
+      "latency_sec": 0.06,
+      "passed": true
+    },
+    {
+      "id": 20,
+      "language": "kg",
+      "type": "out_of_docs",
+      "question": "Бишкектеги тиш доктурда тиш салуунун баасы канча сом турат?",
+      "expected_answer": "Билбейм — ДСУ документтер базасында мындай маалымат жок.",
+      "actual_answer": "Я не имею информации о стоимости лечения зубов в Бишкеке. В предоставленных мной документах нет упоминания о ценах на стоматологические услуги.  \n\nИсточники:  \n- 16_WHO_KG_Opko_Sezgenuusu_zhana_Shashylysh_Belgiler.md  \n- 15_WHO_KG_Diabet_zhana_Altyn_Erezheler.md  \n- 13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md  \n\nВ базе документов нет информации о стоимости стоматологических услуг в Бишкеке.",
+      "sources": [],
+      "status": "not_in_docs",
+      "max_similarity": 0.75,
+      "latency_sec": 92.1,
+      "passed": true
+    }
+  ]
+}

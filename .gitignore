@@ -1,0 +1,11 @@
+# Virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# Raw downloaded dataset (13.5 MB — auto-downloaded by scripts/train_ml_local.py if needed)
+data/cdc_diabetes_brfss2015.csv

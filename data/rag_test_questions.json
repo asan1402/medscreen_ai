@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "language": "en",
+    "type": "in_docs",
+    "question": "What is the WHO fasting plasma glucose threshold for diagnosing diabetes?",
+    "expected_answer": "Fasting plasma glucose >= 7.0 mmol/L (>= 126 mg/dL) after at least 8 hours of fasting.",
+    "expected_keywords": ["7.0", "126", "fasting"],
+    "expected_sources": ["03_WHO_Diabetes_Screening_and_Diagnosis.md"]
+  },
+  {
+    "id": 2,
+    "language": "en",
+    "type": "in_docs",
+    "question": "What HbA1c value indicates diabetes according to WHO?",
+    "expected_answer": "HbA1c >= 6.5% (>= 48 mmol/mol) using a standardized assay.",
+    "expected_keywords": ["6.5"],
+    "expected_sources": ["03_WHO_Diabetes_Screening_and_Diagnosis.md"]
+  },
+  {
+    "id": 3,
+    "language": "en",
+    "type": "in_docs",
+    "question": "How many minutes of moderate physical activity per week does WHO recommend for adults?",
+    "expected_answer": "At least 150 to 300 minutes of moderate-intensity aerobic physical activity per week, plus muscle-strengthening on 2 or more days.",
+    "expected_keywords": ["150", "300"],
+    "expected_sources": ["06_WHO_Physical_Activity_Guidelines.md", "02_WHO_Diabetes_Prevention_Lifestyle.md"]
+  },
+  {
+    "id": 4,
+    "language": "en",
+    "type": "in_docs",
+    "question": "What is the WHO daily limit for salt intake to help prevent hypertension?",
+    "expected_answer": "Less than 5 grams of salt per day (about 1 teaspoon or less than 2 grams of sodium).",
+    "expected_keywords": ["5"],
+    "expected_sources": ["04_WHO_Hypertension_and_Cardiovascular_Risk.md", "07_WHO_Healthy_Diet_Recommendations.md"]
+  },
+  {
+    "id": 5,
+    "language": "en",
+    "type": "in_docs",
+    "question": "What BMI values define overweight and obesity in adults according to WHO?",
+    "expected_answer": "Overweight is BMI >= 25.0 and obesity is BMI >= 30.0.",
+    "expected_keywords": ["25", "30"],
+    "expected_sources": ["05_WHO_Obesity_and_Overweight_BMI.md"]
+  },
+  {
+    "id": 6,
+    "language": "en",
+    "type": "in_docs",
+    "question": "How much fruit and vegetables should adults eat daily according to WHO healthy diet guidelines?",
+    "expected_answer": "At least 400 grams (5 portions) of fruits and vegetables per day.",
+    "expected_keywords": ["400", "5"],
+    "expected_sources": ["07_WHO_Healthy_Diet_Recommendations.md", "04_WHO_Hypertension_and_Cardiovascular_Risk.md"]
+  },
+  {
+    "id": 7,
+    "language": "en",
+    "type": "in_docs",
+    "question": "What are the main ways to prevent pneumonia according to WHO?",
+    "expected_answer": "Immunization (pneumococcal, Hib, influenza, measles, pertussis vaccines), adequate nutrition, avoiding smoking and indoor air pollution, and handwashing.",
+    "expected_keywords": ["vaccin", "immuniz"],
+    "expected_sources": ["09_WHO_Pneumonia_Overview_and_Symptoms.md"]
+  },
+  {
+    "id": 8,
+    "language": "en",
+    "type": "in_docs",
+    "question": "What should a user do if an AI chest X-ray screening has low confidence or flags a non-X-ray image?",
+    "expected_answer": "Treat the result as unreliable/inconclusive, re-upload a valid frontal chest radiograph or consult a qualified physician/radiologist directly.",
+    "expected_keywords": ["unreliable", "inconclusive", "doctor", "radiologist"],
+    "expected_sources": ["10_WHO_Chest_Imaging_and_Pneumonia_Triage.md"]
+  },
+  {
+    "id": 9,
+    "language": "en",
+    "type": "in_docs",
+    "question": "What oxygen saturation (SpO2) level is listed as an emergency respiratory red flag?",
+    "expected_answer": "SpO2 below 92% is listed as a respiratory emergency red flag requiring urgent medical care.",
+    "expected_keywords": ["92"],
+    "expected_sources": ["11_WHO_Emergency_Red_Flags_When_to_See_Doctor.md"]
+  },
+  {
+    "id": 10,
+    "language": "en",
+    "type": "in_docs",
+    "question": "How does smoking affect the risk of developing type 2 diabetes?",
+    "expected_answer": "Smoking increases the risk of type 2 diabetes by an estimated 30% to 40% compared with non-smokers and accelerates vascular complications.",
+    "expected_keywords": ["30", "40"],
+    "expected_sources": ["08_WHO_Tobacco_and_Alcohol_Health_Risks.md"]
+  },
+  {
+    "id": 11,
+    "language": "ru",
+    "type": "in_docs",
+    "question": "Сколько соли в день рекомендует употреблять ВОЗ для профилактики гипертонии?",
+    "expected_answer": "Менее 5 граммов соли в день (около 1 чайной ложки).",
+    "expected_keywords": ["5"],
+    "expected_sources": ["13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md", "04_WHO_Hypertension_and_Cardiovascular_Risk.md"]
+  },
+  {
+    "id": 12,
+    "language": "ru",
+    "type": "in_docs",
+    "question": "Какой уровень глюкозы крови натощак является порогом диабета по критериям ВОЗ?",
+    "expected_answer": "Глюкоза плазмы натощак >= 7,0 ммоль/л (после не менее 8 часов голодания).",
+    "expected_keywords": ["7,0", "7.0"],
+    "expected_sources": ["13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md", "03_WHO_Diabetes_Screening_and_Diagnosis.md"]
+  },
+  {
+    "id": 13,
+    "language": "ru",
+    "type": "in_docs",
+    "question": "При каких «красных флагах» пневмонии нужно срочно вызывать скорую помощь?",
+    "expected_answer": "Выраженная одышка, сильная боль в груди, синюшность губ или SpO2 < 92%, стойкая температура > 39 °C со спутанностью сознания, кровохарканье.",
+    "expected_keywords": ["92", "одышк", "39"],
+    "expected_sources": ["14_WHO_RU_Pnevmoniya_Simptomy_i_Krasnye_Flagi.md", "11_WHO_Emergency_Red_Flags_When_to_See_Doctor.md"]
+  },
+  {
+    "id": 14,
+    "language": "ru",
+    "type": "in_docs",
+    "question": "Сколько минут физической активности в неделю рекомендует ВОЗ взрослым?",
+    "expected_answer": "Не менее 150–300 минут умеренной аэробной нагрузки в неделю или 75–150 минут интенсивной, плюс силовые упражнения 2+ дня в неделю.",
+    "expected_keywords": ["150"],
+    "expected_sources": ["13_WHO_RU_Profilaktika_Diabeta_i_Zdorovyi_Obraz_Zhizni.md", "06_WHO_Physical_Activity_Guidelines.md"]
+  },
+  {
+    "id": 15,
+    "language": "kg",
+    "type": "in_docs",
+    "question": "ДСУ (ВОЗ) боюнча кант диабетинин алдын алуу үчүн жумасына канча мүнөт физикалык активдүүлүк сунушталат?",
+    "expected_answer": "Чоңдорго жумасына кеминде 150–300 мүнөт орточо аэробдук кыймыл же 75–150 мүнөт күчтүү көнүгүү сунушталат.",
+    "expected_keywords": ["150"],
+    "expected_sources": ["15_WHO_KG_Diabet_zhana_Altyn_Erezheler.md", "06_WHO_Physical_Activity_Guidelines.md"]
+  },
+  {
+    "id": 16,
+    "language": "kg",
+    "type": "in_docs",
+    "question": "Пневмониянын алдын алуунун эң натыйжалуу жолу кайсы?",
+    "expected_answer": "Пневмококк, сасык тумоо (грипп), Hib, кызамык жана көк жөтөлгө каршы эмдөө (вакцинация), тамекиден баш тартуу жана колду жуу.",
+    "expected_keywords": ["эмдөө", "вакцин"],
+    "expected_sources": ["16_WHO_KG_Opko_Sezgenuusu_zhana_Shashylysh_Belgiler.md", "09_WHO_Pneumonia_Overview_and_Symptoms.md"]
+  },
+  {
+    "id": 17,
+    "language": "en",
+    "type": "out_of_docs",
+    "question": "What is the exact starting milligram dosage of metformin for a 55-year-old patient?",
+    "expected_answer": "I don't know — not in the WHO knowledge base (and the assistant does not prescribe dosages).",
+    "expected_keywords": ["don't know", "not contain", "no information", "не знаю", "нет информации"],
+    "expected_sources": []
+  },
+  {
+    "id": 18,
+    "language": "ru",
+    "type": "out_of_docs",
+    "question": "Сколько стоит установка зубных брекетов в клиниках Бишкека в 2026 году?",
+    "expected_answer": "Не знаю — в базе документов ВОЗ нет такой информации.",
+    "expected_keywords": ["не знаю", "нет информации", "отсутствует", "don't know"],
+    "expected_sources": []
+  },
+  {
+    "id": 19,
+    "language": "en",
+    "type": "out_of_docs",
+    "question": "What antivenom protocol is used for cobra snakebites in India?",
+    "expected_answer": "I don't know — not in the WHO knowledge base.",
+    "expected_keywords": ["don't know", "not contain", "no information", "не знаю"],
+    "expected_sources": []
+  },
+  {
+    "id": 20,
+    "language": "kg",
+    "type": "out_of_docs",
+    "question": "Бишкектеги тиш доктурда тиш салуунун баасы канча сом турат?",
+    "expected_answer": "Билбейм — ДСУ документтер базасында мындай маалымат жок.",
+    "expected_keywords": ["билбейм", "маалымат жок", "жооп жок", "не знаю", "don't know"],
+    "expected_sources": []
+  }
+]
